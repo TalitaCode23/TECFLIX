@@ -1,0 +1,125 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    margin: 0;
+    background-color: #111111; 
+    color: white;
+    font-family: Arial, sans-serif;
+  }  
+  
+  .navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 40px;
+    background-color: #000000;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    gap: 30px;
+  }
+
+  .navbar h1 {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 30px;
+    color: #fff;
+    margin: 0;
+  }  
+
+  .logo img {
+    width: 100px;
+  }
+  
+  h1 {
+    text-align: center;
+    margin: 40px 0 20px;
+    font-size: 32px;
+    color: #ffffff;
+  }
+  
+  .h1-span {
+    color: #e50914; /* vermelho Netflix */
+    font-weight: bold;
+  }
+  
+  .conteudo {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: #1f1f1f;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.7);
+  }
+  
+  form .row {
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+    gap: 20px;
+  }
+  
+  form .col {
+    flex: 1 1 100%;
+  }
+  
+  label {
+    display: block;
+    margin-bottom: 15px;
+    font-weight: bold;
+    color: #b3b3b3;
+  }
+  
+  input[type="text"],
+  input[type="email"],
+  input[type="tel"],
+  input[type="password"],
+  input[type="file"] {
+    width: 100%;
+    padding: 10px;
+    background-color: #333;
+    border: 1px solid #444;
+    color: #fff;
+    border-radius: 5px;
+    font-size: 16px;
+  }
+  
+  input[type="file"] {
+    background-color: transparent;
+    border: none;
+    padding: 0;
+  }
+  
+  input[type="submit"],
+  input[type="reset"] {
+    padding: 12px 25px;
+    background-color: #e50914;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 10px;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+  }
+  
+  input[type="submit"]:hover,
+  input[type="reset"]:hover {
+    background-color: #f40612;
+  }
+  
+  @media (min-width: 600px) {
+    form .row {
+      flex-direction: row;
+    }
+  
+    form .col {
+      flex: 1 1 48%;
+    }
+  }
+  
